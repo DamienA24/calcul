@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import TableConvertCenth from "@/components/ui/tableConvertCenth";
 import RelatedTools from "@/components/ui/relatedTools";
+import OffreModele from "@/components/ui/offreModele";
 
 export const metadata: Metadata = {
   title:
@@ -152,6 +153,8 @@ export default function ConvertCenth() {
         <section className="my-10" aria-label="Convertisseur">
           <TableConvertCenth />
         </section>
+
+        <OffreModele page="/convertir-centiemes-en-heures" />
 
         <section className="my-10 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-6">

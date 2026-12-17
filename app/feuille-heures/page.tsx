@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import TableHours from "@/components/ui/tableHoursNoSSR";
 import RelatedTools from "@/components/ui/relatedTools";
+import OffreModele from "@/components/ui/offreModele";
 
 export const metadata: Metadata = {
   title: "Feuille de Calcul Heures de Travail | Gratuit | Calcul Heures Pro",
@@ -124,6 +125,8 @@ export default function FeuilleHeures() {
         <section className="my-10" aria-label="Feuille de calcul d'heures">
           <TableHours />
         </section>
+
+        <OffreModele page="/feuille-heures" />
 
         <section className="space-y-6 my-10">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-6">

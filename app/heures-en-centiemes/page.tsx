@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArrayConversion from "@/components/ui/arrayConversion";
 import RelatedTools from "@/components/ui/relatedTools";
+import OffreModele from "@/components/ui/offreModele";
 
 export const metadata: Metadata = {
   title: "Tableau de conversion heures en centièmes | Calcul heures pro",
@@ -99,6 +100,8 @@ export default function ConvertHours() {
         <section className="my-8" aria-label="Tableau de conversion">
           <ArrayConversion />
         </section>
+
+        <OffreModele page="/heures-en-centiemes" />
 
         <section className="mt-10 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-6">
